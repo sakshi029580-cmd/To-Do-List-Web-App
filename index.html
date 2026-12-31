@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To Do App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>My To Do List</h1>
+    <button id="darkBtn">Dark Mode</button>
+    <form id="Task-form">
+        <label>Task</label>
+        <input type="text" id="title" placeholder="Enter your Task">
+        <br><br>
+        <label>priority</label>
+        <select id="priority">
+            <option value="Low">Low</option>
+            <option value="Medium">Medium</option>
+            <option value="High">High</option>
+        </select>
+        <br><br>
+        <label>Due Date</label>
+        <input type = "date" id="dueDate">
+        <br><br>
+
+        <button type="submit">Add Task</button>
+</form>
+<div id="filters">
+    <button id="allBtn">All</button>
+    <button id="activeBtn">Active</button>
+    <button id="completedBtn">Completed</button>
+</div>
+<p>Active Tasks: <span id="activeCount">0</span></p>
+<ul id="taskList"></ul>
+<script src="app.js"></script>
+</body>
+</html>

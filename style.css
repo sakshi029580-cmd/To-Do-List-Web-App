@@ -1,0 +1,130 @@
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f5fb;
+    margin:0;
+    padding:20px;
+}
+h1{
+    text-align: center;
+    color:blueviolet;
+}
+form{
+    width:100%;
+    max-width:500px;
+    margin:30px auto;
+    padding:25px;
+    background-color: white;
+    border-radius: 12px;
+    text-align: left;
+}
+label{
+    
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+input,select {
+    width:100%;
+    padding:12px;
+    border:1px solid #ccc;
+    margin-bottom:15px ;
+    border-radius: 15px;
+
+}
+button{
+    background-color: #6558d3;
+    color:white;
+    padding:12px;
+    border:none;
+    border-radius: 6px;
+    cursor:pointer;
+}
+button:hover{
+    background-color: #493bb5;
+} 
+.low{
+    background-color: #d4edda;
+    border-left: 5px solid green;
+}
+.medium{
+    background-color: #fff3cd;
+    border-left: 5px solid orange;
+}
+.high{
+    background-color: #f8d7da;
+    border-left: 5px solid red;
+}
+#taskList{
+    width:100%;
+    max-width: 500px;
+    margin :20px auto;
+    padding:0;
+    box-sizing:border-box ;
+
+}
+#taskList li{
+    width:100%;
+    padding:15px;
+    margin-bottom: 12px;
+    border-radius: 8px;
+    box-sizing: border-box;
+
+}
+#taskList li {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 12px;
+    padding: 15px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+#taskList li input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    flex: 0 0 18px;
+    margin: 0;
+    cursor: pointer;
+}
+
+#taskList li span {
+    flex: 1;
+    min-width: 0;
+    word-break: break-word;
+}
+
+#taskList li button {
+    flex-shrink: 0;
+}
+.dark {
+    background-color: black;
+    color: white;
+}
+
+.dark .container {
+    background-color: #333;
+}
+.dark form {
+    background-color: #333;
+    color: white;
+}
+
+.dark input,
+.dark select {
+    background-color: #444;
+    color: white;
+}
+.dark #taskList li {
+    background-color: #333;
+    color: white;
+}
+body {
+    overflow-x: hidden;
+}
+
+#taskList li {
+    max-width: 100%;
+    box-sizing: border-box;
+}
